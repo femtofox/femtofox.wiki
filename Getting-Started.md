@@ -35,7 +35,7 @@ If you require a large quantity of Femtofox boards, please get in touch.
 ## Operating System
 
  1. Download the latest image of Foxbuntu from the releases [https://github.com/femtofox/Femtofox/releases/] and extract from the 7z file with [7z program](https://www.7-zip.org/) or suitable alternative.
- 2. Use an image flashing tool such as [Balena Etcher](https://www.balena.io/etcher) to flash the image to a suitable SD card (see [supported hardware](./supported-hardware.md)).
+ 2. Use an image flashing tool such as [Balena Etcher](https://www.balena.io/etcher) to flash the image to a suitable SD card (see [supported hardware](./supported-hardware)).
  Note: the image will not appear bootable to Etcher, but will be functional in use.
  3. Insert the SD card into the reader of the Femtofox.
 
@@ -58,7 +58,7 @@ After first login, run `sudo femto-config` from the command prompt, and launch t
 <details>
 <summary> <B>   USB Config </B> </summary>
 
-See [this page](./usb-config) for details on how to configure via a USB drive.
+See [this page](./usb-config-tool) for details on how to configure via a USB drive.
 </details>
 
 ## Mesh Applications
