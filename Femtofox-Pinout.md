@@ -1,4 +1,4 @@
-### Pinout:
+
 |Pin #|Pin ID |Function      |Luckfox |Pin #|Pin ID |Function      |
 |-----|-------|--------------|--------|-----|-------|--------------|
 |1    |VBus   |5V in/out     |        |22   |1V8    |1.8V out      |
@@ -15,8 +15,6 @@
 
 Pin ID explanation: **1C6** = GPIO bank **1**, group **C**, pin **6**.
 In Meshtasticd's config.yaml we use GPIO bank 1, and subtract 32 from the pin number.
-
-![pinout](../assets/images/luckfox_pinout.png?raw=true)
 
 ![pinout](../blob/main/assets/images/luckfox_pinout.png?raw=true)
 ![pinout](../blob/main/assets/images/luckfox_pico_mini_original_wiring_diagram.jpg?raw=true)
