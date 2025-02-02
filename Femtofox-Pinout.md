@@ -18,6 +18,6 @@ In Meshtasticd's config.yaml we use GPIO bank 1, and subtract 32 from the pin nu
 
 ![pinout](blob/main/assets/images/luckfox_pinout.png)
 
-![pinout](../blob/main/assets/images/luckfox_pinout.png)
+![pinout](../blob/main/assets/images/luckfox_pinout.png?raw=true)
 ![pinout](../blob/main/assets/images/luckfox_pico_mini_original_wiring_diagram.jpg)
 ![pinout](../blob/main/assets/images/femtofox_pinout.png)
