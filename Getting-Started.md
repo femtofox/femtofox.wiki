@@ -4,7 +4,7 @@ This guide assumes a certain level of familiarity with [Meshtastic](meshtastic.o
 
 The Femtofox is similar to, and can functionally replace, a [Raspberry Pi Linux Native Meshtastic node](https://meshtastic.org/docs/hardware/devices/linux-native-hardware/). However, the Foxbuntu OS takes away most of the heavy lifting of a typical install, leaving you free to build your mesh application without the initial hurdles.
 
-### Hardware
+## Hardware
 To get started, you will need a Femtofox. You can either build or buy one.
 
 <B> 1. Building a Femtofox </B>
@@ -32,14 +32,14 @@ The Femtofox Pro is available through the following licensed sellers:
 If you require a large quantity of Femtofox boards, please get in touch.
 </details>
 
-### Operating System
+## Operating System
 
  1. Download the latest image of Foxbuntu from the releases [https://github.com/femtofox/Femtofox/releases/] and extract from the 7z file with [7z program](https://www.7-zip.org/) or suitable alternative.
  2. Use an image flashing tool such as [Balena Etcher](https://www.balena.io/etcher) to flash the image to a suitable SD card (see [supported hardware](./supported_hardware.md)).
  Note: the image will not appear bootable to Etcher, but will be functional in use.
  3. Insert the SD card into the reader of the Femtofox.
 
-### Initial Configuration - Suggested Workflow
+## Initial Configuration - Suggested Workflow
 Foxbuntu is ready to operate almost from the first boot. The settings can be configured using one of the following methods:
 
 <details>
@@ -61,7 +61,7 @@ After first login, run `sudo femto-config` from the command prompt, and launch t
 See [this page](./usb_config.md) for details on how to configure via a USB drive.
 </details>
 
-### Mesh Applications
+## Mesh Applications
 Femtofox is supplied with pre-installed copies of many popular applications, such as:
 
  1. [Meshing Around](https://github.com/SpudGunMan/meshing-around) - a popular auto-responder/query handler/BBS/everything else.
@@ -70,5 +70,5 @@ Femtofox is supplied with pre-installed copies of many popular applications, suc
 
 Additional applications may be added to the default image in future.
 
-### Updating
+## Updating
 Foxbuntu, Meshtasticd and the mesh applications can be updated as using the `Femto-Config` tool.
