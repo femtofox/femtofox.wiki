@@ -34,7 +34,7 @@ If you require a large quantity of Femtofox boards, please get in touch.
 
 ## Operating System
 
- 1. Download the latest image of Foxbuntu from the releases [https://github.com/femtofox/Femtofox/releases/] and extract from the 7z file with [7z program](https://www.7-zip.org/) or suitable alternative.
+ 1. Download the latest image of Foxbuntu from the [releases](https://github.com/femtofox/Femtofox/releases/) and extract from the 7z file with [7z program](https://www.7-zip.org/) or suitable alternative.
  2. Use an image flashing tool such as [Balena Etcher](https://www.balena.io/etcher) to flash the image to a suitable SD card (see [supported hardware](./supported-hardware)).
  Note: the image will not appear bootable to Etcher, but will be functional in use.
  3. Insert the SD card into the reader of the Femtofox.
@@ -46,7 +46,16 @@ Foxbuntu is ready to operate almost from the first boot. The settings can be con
 <summary> <B>  Command Line </B> </summary>
 
  1. Serial console - Connect a USB-C cable to the power/serial port (Femtofox Pro) or connect a serial-USB adaptor to TX/RX/Gnd of UART2 (Femtofox CE).
+
+<details> <summary> Finding the correct com port </summary>
+
+* On Femtofox Pro, connect the *Power USB-C port* to your PC with a cable, and open a serial console application such as PuTTY for windows. Select your the Femtofox's COM port (find the correct COM port in Windows hitting <kbd>WIN</kbd>+<kbd>R</kbd> and entering `cmd /k wmic path Win32_SerialPort get DeviceID, Description && pause`. The port should be named "USB-SERIAL CH340".
+
+</details>
+
  2. SSH via Ethernet - connect a network cable either through the RJ45 port or by soldering directly to the Ethernet headers of the Luckfox (possible but not recommended) and connect it to your network. Identify the IP address via your DHCP server (e.g. your router) and connect using an SSH client of your choice.
+
+At first login, the default username and password is `femto`:`femto`. You are required to change the password on first login.
 
 After first login, run `sudo femto-config` from the command prompt, and launch the setup wizard.
 
