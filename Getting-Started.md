@@ -8,6 +8,7 @@ The Femtofox is similar to, and can functionally replace, a [Raspberry Pi Linux 
 To get started, you will need a Femtofox. You can either build or buy one.
 
 <B> 1. Building a Femtofox </B>
+
 Directions for ordering PCBs and building a Femtofox can be found in the [Community Hardware repo](https://github.com/femtofox/Femtofox_Community_Hardware).
 
 <details>
