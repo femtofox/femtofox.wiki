@@ -80,18 +80,16 @@ See [[USB config tool]] for details on how to configure via a USB drive.
 
 
 ## Mesh Applications
-Femtofox is supplied with pre-installed copies of many popular applications, such as:
+Femtofox is supplied with installers for many popular applications, such as:
 
- 1. [Meshing Around](https://github.com/SpudGunMan/meshing-around) - a popular auto-responder/query handler/BBS/everything else.
- 2. [TheCommsChannel BBS](https://github.com/TheCommsChannel/TC2-BBS-mesh) - a popular BBS application
- 3. [Curses Client for Meshtastic](https://github.com/pdxlocations/curses-client-for-meshtastic) - the simplest, most retro client possible
+1. [Meshing Around](https://github.com/SpudGunMan/meshing-around) - a popular auto-responder/query handler/BBS/everything else.
+2. [TheCommsChannel BBS](https://github.com/TheCommsChannel/TC2-BBS-mesh) - a popular BBS application
+3. [Contact Client for Meshtastic](https://github.com/pdxlocations/curses-client-for-meshtastic) - the simplest, most retro client possible
+4. [Samba file sharing](https://www.samba.org/) - comes preinstalled but disabled. Enable in `femto-config` menu.
 
 Install these through the `femto-config` utility.
 
-Additional applications may be added to the default image in future.
-
-## Updating
-Foxbuntu, Meshtasticd and the mesh applications can be updated as using the `Femto-Config` tool.
+Additional applications will be added to the default image in future.
 
 ## Advanced
 
