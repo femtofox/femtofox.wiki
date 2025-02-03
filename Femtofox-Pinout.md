@@ -18,7 +18,7 @@ In Meshtasticd's config.yaml we use GPIO bank 1, and subtract 32 from the pin nu
 
 ```
 ┌──────────┬────┬─────┬────┬───────────────┬───┬───────────────┐
-│  :KILL  ●│●   │USB-C│   ●│●       PWR-IN │✚ ▬│ 3.3-5V      │
+│  :KILL  ●│●   │USB-C│   ●│●       PWR-IN │✚ ▬│ 3.3-5V       │
 ├───────┐ ●│●   └─────┘   ●│●              └───┘               │
 │ USB-C │ ●│●             ●│●  ┌─────────────────────────────┐ │
 │ PWR   │ ●│●   LUCKFOX   ●│●  │       ┌─────────────┐       │ │
