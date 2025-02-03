@@ -55,14 +55,16 @@ Foxbuntu is ready to operate almost from the first boot. The settings can be con
 
 </details>
 
- 2. SSH via Ethernet - connect a network cable either through the RJ45 port or by soldering directly to the Ethernet headers of the Luckfox (possible but not recommended) and connect it to your network. Identify the IP address via your DHCP server (e.g. your router) and connect using an SSH client of your choice.
+ 2. SSH via wired Ethernet - connect a network cable either through the RJ45 port or by soldering directly to the Ethernet headers of the Luckfox (possible but not recommended) and connect it to your network. Identify the IP address via your DHCP server (e.g. your router) and connect using an SSH client of your choice.
+
+ 3. SSH via Ethernet over USB - only the RTL8152 chipset has been tested, but most adapters should be supported.
 
 At first login, the default username and password is `femto`:`femto`. You are required to change the password on first login.
 
 After first login, run `sudo femto-config` from the command prompt, and launch the setup wizard.
 
-[ 3. Web tool via Wifi AP mode - if a wifi adaptor is identified at first boot, and no configuration is provided for it, then the Femtofox will automatically generate a wifi hotspot to allow configuration. Connect to the wifi hotspot and access the web config tool using `192.168.4.1` in a browser.]: #
-[ 4. SSH via Wifi AP mode - ... ]: #
+[ 4. Web tool via Wifi AP mode - if a wifi adaptor is identified at first boot, and no configuration is provided for it, then the Femtofox will automatically generate a wifi hotspot to allow configuration. Connect to the wifi hotspot and access the web config tool using `192.168.4.1` in a browser.]: #
+[ 5. SSH via Wifi AP mode - ... ]: #
 
 </details>
 
@@ -78,7 +80,15 @@ Femtofox is supplied with pre-installed copies of many popular applications, suc
  2. [TheCommsChannel BBS](https://github.com/TheCommsChannel/TC2-BBS-mesh) - a popular BBS application
  3. [Curses Client for Meshtastic](https://github.com/pdxlocations/curses-client-for-meshtastic) - the simplest, most retro client possible
 
+Install these through the `femto-config` utility.
+
 Additional applications may be added to the default image in future.
 
 ## Updating
 Foxbuntu, Meshtasticd and the mesh applications can be updated as using the `Femto-Config` tool.
+
+## Advanced
+
+### Connecting using RDNIS via usb
+It is possible to use the USB port on the Luckfox as a peripheral network adapter. [see this guide](https://web.archive.org/web/20241006173648/https://wiki.luckfox.com/Luckfox-Pico/Luckfox-Pico-Network-Sharing-1/). Note that in the preconfigured images USB is set to host mode, so you'll have to switch back to peripheral with `sudo luckfox-config`. This is not the recommended as a primary approach, but is available to advanced users.
+
