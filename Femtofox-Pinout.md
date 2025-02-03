@@ -54,7 +54,7 @@ In Meshtasticd's config.yaml we use GPIO bank 1, and subtract 32 from the pin nu
 ♥ Denotes Pro features                                          
 On Community Edition, PWR/DEBUG USB-C replaced by 4pin UART2.   
 PWR/DEBUG USB-C also carries serial with no adapter needed.     
-KILL: add PWR switch or thermal cutoff/fuse & remove resistor."
+KILL: add PWR switch or thermal cutoff/fuse & remove resistor.
 ```
 
 ![pinout](../blob/main/assets/images/luckfox_pinout.png?raw=true)
