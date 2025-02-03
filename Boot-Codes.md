@@ -1,4 +1,4 @@
-When the Femtofox is finished booting, it will blink its User LED (see below) in a pattern which can be used to gather info on its status or help diagnose issues.
+When the Femtofox is finished booting, it will blink its User LED (see below) in a pattern which can be used to gather info on its status or help diagnose issues.<br>
 ![LEDs](../blob/main/assets/images/leds.png?raw=true)
 | LED blink pattern| Meaning| Possible causes| Solutions|
 |--|--|--|--|
