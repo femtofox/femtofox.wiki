@@ -1,5 +1,5 @@
 When the Femtofox is finished booting, it will blink its User LED (see below) in a pattern which can be used to gather info on its status or help diagnose issues.
-![LEDs](assets/images/leds.png)
+![LEDs](../blob/main/assets/images/leds.png)
 | LED blink pattern | Meaning | Possible causes | Solutions |
 |--|--|--|--|
 |<center>⚠️<br>________________<br>1 very long blink, lasting 5 seconds| Failed to mount USB drive. Ignoring.| <li>Invalid filesystem<li>Corrupted partition table<li>Defective USB drive<li>Defective USB OTG adapter | <li>Use a supported partition (FAT32, exFAT, NTFS, ext4)<li>Repair partition table<li>Try another USB drive<li>Try another USB OTG adapter |
