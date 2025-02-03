@@ -18,8 +18,7 @@ Configurable settings are:
 ### Instructions
 The USB drive must be formatted with a single FAT32, exFAT, NTFS (read only - log will not be saved to drive) or ext4 partition. Add a file named `femtofox-config.txt` and whichever settings you would like to change (CaSe sEnSiTiVe).
 The USB configuration tool also blinks boot codes with the USER LED, which can help diagnose issues. Visit the [[Boot Codes]] page for more.
-
-<a href download="assets/femtofox-config.txt">[Get an example USB configuration file here](assets/femtofox-config.txt)
+[Get an example USB configuration file here](assets/femtofox-config.txt)
 ```
 wifi_ssid="Your SSID name"
 wifi_psk="wifipassword"
