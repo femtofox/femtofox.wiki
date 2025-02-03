@@ -9,8 +9,8 @@ Configurable settings are:
  - Timezone
  - Meshtastic:
      - LoRa radio model
-	 - [URL](https://meshtastic.org/docs/software/python/cli/#--seturl-seturl) (used to configure LoRa settings and channels)
-	 - Security: Add Admin Key
+	 - Region, preset, channels via [URL](https://meshtastic.org/docs/software/python/cli/#--seturl-seturl)
+	 - Security: Add Admin Key(s)
 	 - Security: Clear Admin Key List
 	 - Security: [Legacy Admin Channel](https://meshtastic.org/docs/configuration/radio/security/#admin-channel-enabled) enable/disable
 
