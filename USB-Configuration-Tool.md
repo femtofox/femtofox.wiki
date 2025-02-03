@@ -43,6 +43,7 @@ dont_run_if_log_exists="true"
 > Use a timezone as it appears in [the tz database](https://en.wikipedia.org/wiki/List_of_tz_database_time_zones).
 >
 >   **Meshtastic**
+>
 > For `meshtastic_lora_radio`, choose your radio from the supported hardware list.
 > Options are:
 >  `ebyte-e22-900m30s`
