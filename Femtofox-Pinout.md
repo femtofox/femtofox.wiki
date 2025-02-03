@@ -16,6 +16,31 @@
 Pin ID explanation: **1C6** = GPIO bank **1**, group **C**, pin **6**.
 In Meshtasticd's config.yaml we use GPIO bank 1, and subtract 32 from the pin number.
 
+┌──────────┬────┬─────┬────┬───────────────┬───┬───────────────┐
+│⚪:⛊KILL ●│●   │USB-C│   ●│●       PWR-IN │✚ ▬│ 3.3-5V      ⚪│
+├───────┐ ●│●   └─────┘   ●│●              └───┘               │
+│ USB-C │ ●│●             ●│●  ┌─────────────────────────────┐ │
+│ PWR ⛊ │ ●│●   LUCKFOX   ●│●  │       ┌─────────────┐       │ │
+│ DEBUG │ ●│●  PICO MINI  ●│●  │       │             │       │ │
+├───────┘ ●│●             ●│●  │       │             │       │ │
+├───┐     ●│●   FOXHOLE   ●│●  │   E   │             │       │ │
+│ ● │GND  ●│●             ●│●  │   2   │ E22-900M22S │       │ │
+│ ● │3V3  ●│●             ●│●  │   2   │             │       │ │
+│ ● │TX4  ●│●             ●│●  │   |   │             │       │ │
+│ ● │RX4  ●│●             ●│●  │   9   │             │       │ │
+├───┘      └───●─●─●─●─●───┘   │   0   └─────────────┘       │ │
+│⚪                            │   0    ┌───────────┐        │ │
+├──────────────────┐           │   M    │           │        │ │
+│ ● RX-            │ I2C GROVE │   3    │   SEEED   │        │ │
+│ ● RX+            │ ┌───────┐ │   0    │WIO  SX1262│        │ │
+│ ● GND  ETHERNET  │ │● ● ● ●│ │   S    │           │        │ │
+│ ● TX-            │ ╞═══════╡ │        └───────────┘        │ │
+│ ● TX+            │ │● ● ● ●│ │                             │ │
+├──────────────────┘ └───────┘ └─────────────────────────────┘ │
+│  ●  ●  ●  ●  ●  ●  ●  ●  ●  ●  ●  ●  ●  ●  ●  ●  ●  ●  ●  ■  │
+│⚪●  ●  ●  ●  ●  ●  ⛊  ⛊  ⛊  ●  ⛊  ⛊  ●  ●  ●  ●  ●  ●  ●  ●⚪│
+└──────────────────────────────────────────────────────────────┘
+
 ![pinout](../blob/main/assets/images/luckfox_pinout.png?raw=true)
 ![pinout](../blob/main/assets/images/luckfox_pico_mini_original_wiring_diagram.jpg?raw=true)
 ![pinout](../blob/main/assets/images/femtofox_pinout.png?raw=true)
