@@ -32,6 +32,12 @@ The Femtofox Pro is available through the following licensed sellers:
 If you require a large quantity of Femtofox boards, please get in touch.
 </details>
 
+### Additional hardware
+
+See [[supported hardware]] for Wifi, Realtime Clocks (RTC) and more.
+
+To keep accurate time, it is strongly recommended that an RTC module be installed (see [[supported hardware]]). Alternatively, network time can be used via an internet connection can be utilized. Femtofox uses [Chrony](https://chrony-project.org/) to handle this.
+
 ## Operating System
 
  1. Download the latest image of Foxbuntu from the [releases](https://github.com/femtofox/Femtofox/releases/) and extract from the 7z file with [7z program](https://www.7-zip.org/) or suitable alternative.
