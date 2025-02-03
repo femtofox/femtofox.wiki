@@ -18,10 +18,10 @@ In Meshtasticd's config.yaml we use GPIO bank 1, and subtract 32 from the pin nu
 
 ```
 ┌──────────┬────┬─────┬────┬───────────────┬───┬───────────────┐
-│⚪:⛊KILL ●│●   │USB-C│   ●│●       PWR-IN │✚ ▬│ 3.3-5V      ⚪│
+│  :KILL  ●│●   │USB-C│   ●│●       PWR-IN │✚ ▬│ 3.3-5V      │
 ├───────┐ ●│●   └─────┘   ●│●              └───┘               │
 │ USB-C │ ●│●             ●│●  ┌─────────────────────────────┐ │
-│ PWR ⛊ │ ●│●   LUCKFOX   ●│●  │       ┌─────────────┐       │ │
+│ PWR   │ ●│●   LUCKFOX   ●│●  │       ┌─────────────┐       │ │
 │ DEBUG │ ●│●  PICO MINI  ●│●  │       │             │       │ │
 ├───────┘ ●│●             ●│●  │       │             │       │ │
 ├───┐     ●│●   FOXHOLE   ●│●  │   E   │             │       │ │
@@ -30,7 +30,7 @@ In Meshtasticd's config.yaml we use GPIO bank 1, and subtract 32 from the pin nu
 │ ● │TX4  ●│●             ●│●  │   |   │             │       │ │
 │ ● │RX4  ●│●             ●│●  │   9   │             │       │ │
 ├───┘      └───●─●─●─●─●───┘   │   0   └─────────────┘       │ │
-│⚪                            │   0    ┌───────────┐        │ │
+│                              │   0    ┌───────────┐        │ │
 ├──────────────────┐           │   M    │           │        │ │
 │ ● RX-            │ I2C GROVE │   3    │   SEEED   │        │ │
 │ ● RX+            │ ┌───────┐ │   0    │WIO  SX1262│        │ │
@@ -39,7 +39,7 @@ In Meshtasticd's config.yaml we use GPIO bank 1, and subtract 32 from the pin nu
 │ ● TX+            │ │● ● ● ●│ │                             │ │
 ├──────────────────┘ └───────┘ └─────────────────────────────┘ │
 │  ●  ●  ●  ●  ●  ●  ●  ●  ●  ●  ●  ●  ●  ●  ●  ●  ●  ●  ●  ■  │
-│⚪●  ●  ●  ●  ●  ●  ⛊  ⛊  ⛊  ●  ⛊  ⛊  ●  ●  ●  ●  ●  ●  ●  ●⚪│
+│  ●  ●  ●  ●  ●  ●  ●  ●  ●  ●  ●  ●  ●  ●  ●  ●  ●  ●  ●  ●  │
 └──────────────────────────────────────────────────────────────┘```
 
 ![pinout](../blob/main/assets/images/luckfox_pinout.png?raw=true)
