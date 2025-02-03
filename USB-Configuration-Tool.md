@@ -46,17 +46,17 @@ dont_run_if_log_exists="true"
 >
 > For `meshtastic_lora_radio`, choose your radio from the supported hardware list.
 > Options are:
->  `ebyte-e22-900m30s`
->  `ebyte-e22-900m22s`
->  `ebyte-e80-900m22s` (experimental)
-> - `heltec-ht-ra62`
->  `seeed-wio-sx1262`
->  `waveshare-sx126x-xxxm`
->  `ai-thinker-ra-01sh`
->  `sx1262_tcxo` (for Ebyte E22-900M30SM, Ebyte E22-900M22S, Heltec HT-RA62, Seeed Wio SX1262)
-> - `sx1262_xtal` (for AiThinker RA01SH, and Waveshare Pi hat)
-> - `lr1121_tcxo` (experimental, for Ebyte E80-900M2213S)
-> - `none` _(for simulated radio)
+>  - `ebyte-e22-900m30s`
+>  - `ebyte-e22-900m22s`
+>  - `ebyte-e80-900m22s` _(experimental)_
+>  - `heltec-ht-ra62`
+>  - `seeed-wio-sx1262`
+>  - `waveshare-sx126x-xxxm`
+>  - `ai-thinker-ra-01sh`
+>  - `sx1262_tcxo` _(for Ebyte E22-900M30SM, Ebyte E22-900M22S, Heltec HT-RA62, Seeed Wio SX1262)_
+>  - `sx1262_xtal` _(for AiThinker RA01SH, and Waveshare Pi hat)_
+>  - `lr1121_tcxo` _(experimental, for Ebyte E80-900M2213S)_
+>  - `none` _(for simulated radio)_
 >
 > Clearing the `meshtastic_admin_key` list: The admin key list can contain up to three keys - if more are added they will be ignored. The USB configuration tool supports clearing the admin key list, after which you will need to re-add your admin key/s in a second operation. To clear the admin key list, enter `meshtastic_admin_key="clear"`.
 
