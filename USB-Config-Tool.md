@@ -1,4 +1,6 @@
-To configure some Femtofox settings such as wifi, you can insert a USB flash drive containing a configuration file. On boot, the system will automatically recognize, mount and implement the settings you specify. The tool can also be run from the `femto-config` tool, in the `Utilities` menu.
+
+## Intro
+It is easy to configure many basic Femtofox settings by simply inserting a USB flash drive containing a configuration file into the USB-C port of the Luckfox using an OTG adapter. On boot, the system will automatically recognize, mount and implement the settings you specify. The tool can also be re-run using the `Utilities` menu in the `femto-config` tool via the command line.
 
 Configurable settings are:
  - Wifi SSID
