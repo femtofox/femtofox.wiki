@@ -1,5 +1,5 @@
 # [[Getting started]]
-## [[USB Config Tool]]
-## [[Femtofox Pinout]]
-## [[Boot Codes]]
+* ## [[USB Config Tool]]
+* ## [[Femtofox Pinout]]
+* ## [[Boot Codes]]
 # [[Supported Hardware]]
