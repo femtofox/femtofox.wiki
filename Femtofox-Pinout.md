@@ -41,6 +41,17 @@ In Meshtasticd's config.yaml we use GPIO bank 1, and subtract 32 from the pin nu
 │  ●  ●  ●  ●  ●  ●  ●  ●  ●  ●  ●  ●  ●  ●  ●  ●  ●  ●  ●  ■  │
 │  ●  ●  ●  ●  ●  ●  ●  ●  ●  ●  ●  ●  ●  ●  ●  ●  ●  ●  ●  ●  │
 └──────────────────────────────────────────────────────────────┘
+
+               R              M  M                              
+   G           X        G  C  I  O  3           G     S  S  3   
+   N           E        N  L  S  S  V           N     C  D  V   
+   D           N        D  K  O  I  3           D     L  A  3   
+   ●  ●  ●  ●  ●  ●  ●  ●  ●  ●  ●  ●  ●  ●  ●  ●  ●  ●  ●  ■   
+   ●  ●  ●  ●  ●  ●  ⛊  ⛊  ⛊  ●  ●  ⛊  ⛊  ●  ●  ●  ●  ●  ●  ●   
+   C  B  I  G  G  G  G  S  S     G  R  T  G  R  R  T  G  5  5   
+   S  U  R  N  P  N  P  R  R     N  X  X  N  S  X  X  N  V  V   
+   0  S  Q  D  I  D  I  A  A     D  2  2  D  T  4  4  D         
+      Y        O     O  1  0                                    
 ```
 
 ![pinout](../blob/main/assets/images/luckfox_pinout.png?raw=true)
