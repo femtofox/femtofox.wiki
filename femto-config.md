@@ -84,3 +84,12 @@ Main Menu
     ├── About Luckfox
     └── About Ubuntu
 ```
+
+```sudo femto-config -h
+If script is run without arguments, femto-config menu will load.
+Options are:
+-h This message
+-l Set LoRa radio model menu
+-L Meshtastic legacy admin menu
+-w Set Wi-Fi config menu
+```
