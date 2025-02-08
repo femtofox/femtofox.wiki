@@ -1,5 +1,5 @@
 Each script is a collection of tools used by various Foxbuntu features to manage your node.
-||||
+|Filename|Description|Details|
 |------------------------------|-------------------------------------------------------------------|---------------------------------------------------------------------------|
 | **femto-config**                 | Main configuration menu                                           | Primary system management script—launches all other configuration tools.  |
 | **femto-boot-complete.sh**       | Runs post-boot tasks                                              | Confirms successful boot and initializes system services.                 |
