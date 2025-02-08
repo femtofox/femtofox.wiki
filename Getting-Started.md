@@ -96,3 +96,5 @@ Additional applications will be added to the default image in future.
 ### Connecting using RDNIS via usb
 It is possible to use the USB port on the Luckfox as a peripheral network adapter. [see this guide](https://web.archive.org/web/20241006173648/https://wiki.luckfox.com/Luckfox-Pico/Luckfox-Pico-Network-Sharing-1/). Note that in the preconfigured images USB is set to host mode, so you'll have to switch back to peripheral with `sudo luckfox-config`. This is not the recommended as a primary approach, but is available to advanced users.
 
+### Building Foxbuntu images
+You can build your own Foxbuntu image, following the guide in [[Building-Foxbuntu-(WSL)]].
