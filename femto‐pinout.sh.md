@@ -1,4 +1,4 @@
-Displays Femtofox hardware pinouts
+Displays [[Femtofox pinout]]s
 
 Quick GPIO, UART, I2C, and LoRa pin reference.
 
