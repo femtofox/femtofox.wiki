@@ -143,6 +143,7 @@ First-time setup wizard GUI. User-friendly UI for configuring Wi-Fi, hostname, a
 
 ### time_change.sh
 Run by /etc/systemd/system/time-monitor.service.
+
 Detects large time changes (≥1 week) and restarts meshtasticd.	Prevents time desynchronization issues in the mesh network.
 
 ### femto-network-config.sh
