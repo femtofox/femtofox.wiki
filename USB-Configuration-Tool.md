@@ -7,8 +7,8 @@ Configurable settings are:
 - Timezone
 - Activity LED (blinky light - disable for minor power savings)
 - Meshtastic:
- - [LoRa radio model](https://github.com/femtofox/femtofox/blob/main/supported_hardware.md)
- - [URL](https://meshtastic.org/docs/software/python/cli/#--seturl-seturl) (used to configure LoRa settingschannels and generate the QR code)
+ - [LoRa radio model](https://github.com/femtofox/femtofox/wiki/Supported-Hardware)
+ - [URL](https://meshtastic.org/docs/software/python/cli/#--seturl-seturl) (used to configure LoRa settings/channels and generate the QR code)
  - Security: [public key](https://meshtastic.org/docs/configuration/radio/security/#public-key)
  - Security: [private key](https://meshtastic.org/docs/configuration/radio/security/#private-key)
  - Security: Add [Admin Key](https://meshtastic.org/docs/configuration/radio/security/#admin-key)
