@@ -7,7 +7,7 @@ Each script is a collection of tools used by various Foxbuntu features to manage
 | **[[femto-meshtasticd-config.sh]]**  | Configures meshtasticd                                            | Automates LoRa radio selection, security keys, and network settings.      |
 | **[[femto-runonce.sh]]**             | First-time boot setup                                             | Initial setup script that optimizes storage and security.                 |
 | **[[button.sh]]**                    | Detects button presses                                            | Provides hardware control (Wi-Fi toggle, reboot, shutdown).               |
-| **[[femto-kernel-modules.sh]]**      | Manages kernel modules                                            | Allows easy hardware customization without modifying system files.        |
+| **[[femto-kernel-modules.sh]]**      | Menu for managing kernel modules                                  | Allows easy customization without manually modifying system files.        |
 | **[[femto-pinout.sh]]**              | Displays Femtofox hardware pinouts                                | Quick GPIO, UART, I2C, and LoRa pin reference.                            |
 | **[[femto-license.sh]]**             | Displays Femtofox, Ubuntu, and Meshtastic licenses                | Ensures legal compliance for open-source and commercial projects.         |
 | **[[femto-usb-config-tool.sh]]**     | Reads USB config file (femtofox-config.txt) and applies settings  | Enables plug-and-play remote configuration via USB drive.                 |
