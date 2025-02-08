@@ -1,4 +1,6 @@
-To configure some Femtofox settings such as wifi, you can insert a USB flash drive containing a configuration file. On boot, the system will automatically recognize, mount and implement the settings you specify. The tool can also be run from the `femto-config` tool, in the `Utilities` menu.
+The easiest way to configure a new Femtofox is via the menu system, which can be opened with `sudo femto-config`. If, however, you do not have SSH or serial access, or need to configure multiple Femtofoxes, you can use the USB configuration tool.
+
+Insert a USB flash drive containing a configuration file. On boot, the system will automatically recognize, mount and implement the settings you specify. The tool can also be run from the `femto-config` tool, in the `Utilities` menu.
 
 Configurable settings are:
 - Wifi SSID
