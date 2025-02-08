@@ -2,7 +2,8 @@ Configures meshtasticd
 
 Automates LoRa radio selection, security keys, and network settings.
 
-```sudo femto-meshtasticd-config.sh -h
+```
+sudo femto-meshtasticd-config.sh -h
 Options are:
 -h             This message
 -i             Get important node info
