@@ -2,7 +2,7 @@ Each script is a collection of tools used by various Foxbuntu features to manage
 | **Filename**                 | **Description**                                                   | **Details**                                                               |
 |------------------------------|-------------------------------------------------------------------|---------------------------------------------------------------------------|
 | **[[femto-config]]**                 | Main configuration menu                                           | Primary system management script—launches all other configuration tools.  |
-| **[femto-boot-complete.sh](https://github.com/femtofox/femtofox/wiki/femto%E2%80%90boot%E2%80%90complete.sh)**       | Runs post-boot tasks                                              | Confirms successful boot by flashing LED (see                 |
+| **[femto-boot-complete.sh](https://github.com/femtofox/femtofox/wiki/femto%E2%80%90boot%E2%80%90complete.sh)**       | Runs post-boot tasks                                              | Confirms successful boot by flashing LED (see [[Boot Codes]]                |
 | **[[femto-set-time.sh]]**            | Manages system time                                               | Prevents clock drift, ensuring accurate logs & messages.                  |
 | **[[femto-meshtasticd-config.sh]]**  | Configures meshtasticd                                            | Automates LoRa radio selection, security keys, and network settings.      |
 | **[[femto-runonce.sh]]**             | First-time boot setup                                             | Initial setup script that optimizes storage and security.                 |
