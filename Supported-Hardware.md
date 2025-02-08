@@ -10,7 +10,7 @@
 |Misc. hardware|<li>USB hubs (powered or not)<li>Thumb drives<li>SD card readers||If power draw exceeds supply, the device will reboot, bootloop or hard crash. Unpowered USB hubs seem to be notorious for causing reboots.<br>Some users have reported that USB-C flash drives do not work. This requires more study.|
 
 ### Wifi chipsets
-The following wifi chipsets/devices have their drivers included in the OS images. Most of these have not been tested. Note that power consumption metrics are for a specific version of a chipset and may not apply to all implementations.
+The following wifi chipsets/devices have their drivers included in the OS images. Most of these have not been tested. Note that power consumption metrics are for a specific product using the chipset and may not apply to all implementations.
 
 |Chipset:               |Tested?|Recommended?|Power usage |Notes|
 |-----------------------|-------|------------|------------|-----|
