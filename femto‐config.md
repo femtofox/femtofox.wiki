@@ -85,7 +85,8 @@ Main Menu
     └── About Ubuntu
 ```
 
-```sudo femto-config -h
+```
+sudo femto-config -h
 If script is run without arguments, femto-config menu will load.
 Options are:
 -h This message
