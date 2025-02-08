@@ -1,4 +1,4 @@
-Each script is a collection of tools used by various Foxbuntu features to manage your node.
+Each script is a tool or collection of tools used by various Foxbuntu features to manage your Femtofox.
 | **Filename**                 | **Description**                                                   | **Details**                                                               |
 |------------------------------|-------------------------------------------------------------------|---------------------------------------------------------------------------|
 | **[femto-config](https://github.com/femtofox/femtofox/wiki/femto%E2%80%90config)**                | Main configuration menu                                           | Primary system management script—launches all other configuration tools.  |
