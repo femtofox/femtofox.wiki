@@ -1,4 +1,9 @@
 Each script is a tool or collection of tools used by various Foxbuntu features to manage your Femtofox.
+
+> [!note] 
+> All of these scripts are called automatically by `femto-config`, there is no need to call them separately.
+
+
 | **Filename**                 | **Description**                                                   | **Details**                                                               |
 |------------------------------|-------------------------------------------------------------------|---------------------------------------------------------------------------|
 | **[femto-config](https://github.com/femtofox/femtofox/wiki/femto%E2%80%90config)**                | Main configuration menu                                           | Primary system management script—launches all other configuration tools.  |
