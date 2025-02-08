@@ -2,7 +2,7 @@ Each script is a collection of tools used by various Foxbuntu features to manage
 
 |                                  |                                                                   |                                                                           |
 |----------------------------------|-------------------------------------------------------------------|---------------------------------------------------------------------------|
-| **femto-config **                | Main configuration menu                                           | Primary system management script—launches all other configuration tools.  |
+| ****femto**-config **                | Main configuration menu                                           | Primary system management script—launches all other configuration tools.  |
 | **femto-boot-complete.sh **      | Runs post-boot tasks                                              | Confirms successful boot and initializes system services.                 |
 | **femto-set-time.sh **           | Manages system time                                               | Prevents clock drift, ensuring accurate logs & messages.                  |
 | **femto-meshtasticd-config.sh ** | Configures meshtasticd                                            | Automates LoRa radio selection, security keys, and network settings.      |
