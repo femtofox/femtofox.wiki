@@ -12,8 +12,8 @@ Each script is a tool or collection of tools used by various Foxbuntu features t
 | **femto-license.sh**            | Displays Femtofox, Ubuntu, and Meshtastic licenses                | Ensures legal compliance for open-source and commercial projects.         |
 | **femto-usb-config-tool.sh**    | Reads USB config file (femtofox-config.txt) and applies settings  | Enables plug-and-play remote configuration via USB drive.                 |
 | **femto-utils.sh**              | System utilities                                                  | Provides logging, service management, and debugging tools.                |
-| **femto-software.sh**           | Software package manager                                          | Simplifies installing & updating software.                       |
-| **femto-install-wizard.sh**     | First-time setup wizard                                           | User-friendly UI for configuring Wi-Fi, hostname, and LoRa.               |
+| **femto-software.sh**           | Software package manager GUI                                      | Simplifies installing & updating software.                       |
+| **femto-install-wizard.sh**     | First-time setup wizard GUI                                       | User-friendly UI for configuring Wi-Fi, hostname, and LoRa.               |
 | **time_change.sh**              | Detects large time changes (≥1 week) and restarts meshtasticd     | Prevents time desynchronization issues in the mesh network.               |
 | **femto-network-config.sh**     | Wi-Fi, Ethernet, and hostname management                          | Automates network setup for Wi-Fi and Ethernet.                           |
 | **wifi-mesh-control.sh**        | Keeps Wi-Fi states synchronized                                   | Prevents connectivity issues between Linux and Meshtastic.                |
@@ -136,10 +136,10 @@ Options are:
 ```
 
 ### femto-software.sh
-Software package manager. Simplifies installing & updating software.
+Software package manager GUI. Simplifies installing & updating software.
 
 ### femto-install-wizard.sh
-First-time setup wizard. User-friendly UI for configuring Wi-Fi, hostname, and LoRa.
+First-time setup wizard GUI. User-friendly UI for configuring Wi-Fi, hostname, and LoRa.
 
 ### time_change.sh
 Run by /etc/systemd/system/time-monitor.service.
