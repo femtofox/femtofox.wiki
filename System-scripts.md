@@ -1,7 +1,7 @@
 Each script is a tool or collection of tools used by various Foxbuntu features to manage your Femtofox.
 
 > [!note] 
-> All of these scripts are called automatically by the [[femto-config]] tool, there is no need to call them separately from command line.
+> All of these scripts are called automatically by the [`femto-config`](https://github.com/femtofox/femtofox/wiki/femto%E2%80%90config) tool, there is no need to call them separately from command line.
 
 
 | **Filename**                 | **Description**                                                   | **Details**                                                               |
