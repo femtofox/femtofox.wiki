@@ -2,7 +2,8 @@ Displays [[Femtofox pinout]]s
 
 Quick GPIO, UART, I2C, and LoRa pin reference.
 
-```sudo femto-pinout.sh -h
+```
+sudo femto-pinout.sh -h
 Options are:
 -h             This message
 -f             Femtofox pinout
