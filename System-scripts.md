@@ -13,7 +13,7 @@ Each script is a tool or collection of tools used by various Foxbuntu features t
 | **[femto-runonce.sh](#femto-runoncesh)**            | First-time boot setup                                             | Initial setup script that optimizes storage and security.                 |
 | **[button.sh](#buttonsh)**                   | Detects button presses                                            | Provides hardware control (Wi-Fi toggle, reboot, shutdown).               |
 | **[femto-kernel-modules.sh](#femto-kernel-modulessh)**     | Menu for managing kernel modules                                  | Allows easy customization without manually modifying system files.        |
-| **[femto-pinout.sh](s#femto-pinoutsh)**             | Displays Femtofox hardware pinouts                                | Quick GPIO, UART, I2C, and LoRa pin reference.                            |
+| **[femto-pinout.sh](#femto-pinoutsh)**             | Displays Femtofox hardware pinouts                                | Quick GPIO, UART, I2C, and LoRa pin reference.                            |
 | **[femto-license.sh](#femto-licensesh)**            | Displays Femtofox, Ubuntu, and Meshtastic licenses                | Ensures legal compliance for open-source and commercial projects.         |
 | **[femto-usb-config-tool.sh](#femto-usb-config-toolsh)**    | Reads USB config file (femtofox-config.txt) and applies settings  | Enables plug-and-play remote configuration via USB drive.                 |
 | **[femto-utils.sh](#femto-utilssh)**              | System utilities                                                  | Provides logging, service management, and debugging tools.                |
