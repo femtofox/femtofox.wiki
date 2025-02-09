@@ -7,21 +7,21 @@ Each script is a tool or collection of tools used by various Foxbuntu features t
 | **Filename**                 | **Description**                                                   | **Details**                                                               |
 |------------------------------|-------------------------------------------------------------------|---------------------------------------------------------------------------|
 | **[femto-config](https://github.com/femtofox/femtofox/wiki/femto%E2%80%90config)**                | Main configuration menu                                           | Primary system management script—launches all other configuration tools.  |
-| **femto-boot-complete.sh**       | Runs post-boot tasks                                              | Confirms successful boot by flashing LED (see [[Boot Codes]]                |
-| **femto-set-time.sh**           | Manages system time                                               | Prevents clock drift, ensuring accurate logs & messages.                  |
-| **femto-meshtasticd-config.sh** | Configures meshtasticd                                            | Automates LoRa radio selection, security keys, and network settings.      |
-| **femto-runonce.sh**            | First-time boot setup                                             | Initial setup script that optimizes storage and security.                 |
-| **button.sh**                   | Detects button presses                                            | Provides hardware control (Wi-Fi toggle, reboot, shutdown).               |
-| **femto-kernel-modules.sh**     | Menu for managing kernel modules                                  | Allows easy customization without manually modifying system files.        |
-| **femto-pinout.sh**             | Displays Femtofox hardware pinouts                                | Quick GPIO, UART, I2C, and LoRa pin reference.                            |
-| **femto-license.sh**            | Displays Femtofox, Ubuntu, and Meshtastic licenses                | Ensures legal compliance for open-source and commercial projects.         |
-| **femto-usb-config-tool.sh**    | Reads USB config file (femtofox-config.txt) and applies settings  | Enables plug-and-play remote configuration via USB drive.                 |
-| **femto-utils.sh**              | System utilities                                                  | Provides logging, service management, and debugging tools.                |
-| **femto-software.sh**           | Software package manager GUI                                      | Simplifies installing & updating software.                       |
-| **femto-install-wizard.sh**     | First-time setup wizard GUI                                       | User-friendly UI for configuring Wi-Fi, hostname, and LoRa.               |
-| **time_change.sh**              | Detects large time changes (≥1 week) and restarts meshtasticd     | Prevents time desynchronization issues in the mesh network.               |
-| **femto-network-config.sh**     | Wi-Fi, Ethernet, and hostname management                          | Automates network setup for Wi-Fi and Ethernet.                           |
-| **wifi-mesh-control.sh**        | Keeps Wi-Fi states synchronized                                   | Prevents connectivity issues between Linux and Meshtastic.                |
+| **[femto-boot-complete.sh](#femto-boot-completesh)**       | Runs post-boot tasks                                              | Confirms successful boot by flashing LED (see [[Boot Codes]])                |
+| **[femto-set-time.sh](System-scripts#femto-set-timesh)**           | Manages system time                                               | Prevents clock drift, ensuring accurate logs & messages.                  |
+| **[femto-meshtasticd-config.sh](System-scripts#femto-meshtasticd-configsh)** | Configures meshtasticd                                            | Automates LoRa radio selection, security keys, and network settings.      |
+| **[femto-runonce.sh](System-scripts#femto-runoncesh)**            | First-time boot setup                                             | Initial setup script that optimizes storage and security.                 |
+| **[button.sh](System-scripts#buttonsh)**                   | Detects button presses                                            | Provides hardware control (Wi-Fi toggle, reboot, shutdown).               |
+| **[femto-kernel-modules.sh](System-scripts#femto-kernel-modulessh)**     | Menu for managing kernel modules                                  | Allows easy customization without manually modifying system files.        |
+| **[femto-pinout.sh](System-scripts#femto-pinoutsh)**             | Displays Femtofox hardware pinouts                                | Quick GPIO, UART, I2C, and LoRa pin reference.                            |
+| **[femto-license.sh](System-scripts#femto-licensesh)**            | Displays Femtofox, Ubuntu, and Meshtastic licenses                | Ensures legal compliance for open-source and commercial projects.         |
+| **[femto-usb-config-tool.sh](System-scripts#femto-usb-config-toolsh)**    | Reads USB config file (femtofox-config.txt) and applies settings  | Enables plug-and-play remote configuration via USB drive.                 |
+| **[femto-utils.sh](System-scripts#femto-utilssh)**              | System utilities                                                  | Provides logging, service management, and debugging tools.                |
+| **[femto-software.sh](System-scripts#femto-softwaresh)**           | Software package manager GUI                                      | Simplifies installing & updating software.                       |
+| **[femto-install-wizard.sh](System-scripts#femto-install-wizardsh)**     | First-time setup wizard GUI                                       | User-friendly UI for configuring Wi-Fi, hostname, and LoRa.               |
+| **[time_change.sh](System-scripts#time_changesh)**              | Detects large time changes (≥1 week) and restarts meshtasticd     | Prevents time desynchronization issues in the mesh network.               |
+| **[femto-network-config.sh](System-scripts#femto-network-configsh)**     | Wi-Fi, Ethernet, and hostname management                          | Automates network setup for Wi-Fi and Ethernet.                           |
+| **[wifi-mesh-control.sh](System-scripts#[wifi-mesh-controlsh)**        | Keeps Wi-Fi states synchronized                                   | Prevents connectivity issues between Linux and Meshtastic.                |
 
 ### femto-boot-complete.sh
 Run by /etc/systemd/system/femto-boot-complete.service.
