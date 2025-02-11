@@ -1,4 +1,6 @@
-Each script is a tool or collection of tools used by various Foxbuntu features to manage your Femtofox.
+Following is a list of the system scripts that make Foxbuntu work. Each script is a tool or collection of tools used by various Foxbuntu features to manage your Femtofox.
+
+Scripts are located in `/usr/local/bin`, while femto* services are located in `/etc/systemd/system`.
 
 > [!note] 
 > All of these scripts are called automatically by the [`femto-config`](https://github.com/femtofox/femtofox/wiki/femto%E2%80%90config) tool, there is no need to call them separately from command line.
