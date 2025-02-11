@@ -171,7 +171,7 @@ Options are:
 
 To set Wi-Fi settings, use -r as last argument to trigger reset after wpa_supplicant.conf is modified.
 ```
-### wifi-mesh-control.sh
+### femto-wifi-mesh-control.sh
 Run by \etc\systemd\system\femto-wifi-mesh-control.service.
 
 Keeps Wi-Fi settings synchronized between Linux and Meshtastic. Prevents connectivity issues between Linux and Meshtastic
