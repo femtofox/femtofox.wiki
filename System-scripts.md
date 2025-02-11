@@ -3,7 +3,7 @@ Following is a list of the system scripts that make Foxbuntu work. Each script i
 Scripts are located in `/usr/local/bin`, while femto* services are located in `/etc/systemd/system`.
 
 > [!note] 
-> All of these scripts are called automatically by the [`femto-config`](https://github.com/femtofox/femtofox/wiki/femto%E2%80%90config) tool, there is no need to call them separately from command line.
+> All of these scripts are called automatically by the [`femto-config`](https://github.com/femtofox/femtofox/wiki/femto%E2%80%90config) tool, there is no need to call them separately from command line, unless you enjoy command line shenanigans. 
 
 
 | **Filename**                 | **Description**                                                   | **Details**                                                               |
