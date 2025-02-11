@@ -168,7 +168,6 @@ Options are:
 
 To set Wi-Fi settings, use -r as last argument to trigger reset after wpa_supplicant.conf is modified.
 ```
-
 ### femto-watchclock-dog.sh
 Run by /etc/systemd/system/femto-watchclock-dog.service.
 
