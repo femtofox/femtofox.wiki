@@ -12,7 +12,13 @@ Main Menu
 │   ├── View Ethernet settings
 │   ├── Restart networking
 │   ├── Set hostname
-│   └── Test internet connection
+│   ├── Test internet connection
+│   └── Manage Meshtastic wifi sync
+│       ├── View detailed service status
+│       ├── Start/restart service
+│       ├── Stop service
+│       ├── Disable service
+│       └── Enable service
 ├── Meshtastic
 │   ├── View node info
 │   ├── View configuration URL & QR code
@@ -26,8 +32,8 @@ Main Menu
 │   │   ├── Set admin key
 │   │   ├── Clear admin keys
 │   │   └── Legacy admin channel
-│   │        ├── Enable
-│   │        └── Disable (default)
+│   │       ├── Enable
+│   │       └── Disable (default)
 │   ├── Mesh connectivity test
 │   ├── Manage Meshtasticd service
 │   │   ├── View detailed service status
@@ -39,17 +45,17 @@ Main Menu
 │   └── Uninstall Meshtasticd
 ├── Software manager
 │   └── Select package to install
-│        ├── Run software
-│        ├── Install
-│        ├── Uninstall
-│        ├── Initialize
-│        ├── Upgrade
-│        ├── Enable service
-│        ├── Disable service
-│        ├── Stop service
-│        ├── Start/restart service
-│        ├── Detailed service status
-│        └── License (button)
+│       ├── Run software
+│       ├── Install
+│       ├── Uninstall
+│       ├── Initialize
+│       ├── Upgrade
+│       ├── Enable service
+│       ├── Disable service
+│       ├── Stop service
+│       ├── Start/restart service
+│       ├── Detailed service status
+│       └── License (button)
 ├── Utilities
 │   ├── View system info
 │   │   ├── CPU
