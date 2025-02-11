@@ -22,7 +22,7 @@ Scripts are located in `/usr/local/bin`, while femto* services are located in `/
 | **[femto-software.sh](#femto-softwaresh)**           | Software package manager GUI                                      | Simplifies installing & updating software.                       |
 | **[femto-install-wizard.sh](#femto-install-wizardsh)**     | First-time setup wizard GUI                                       | User-friendly UI for configuring Wi-Fi, hostname, and LoRa.               |
 | **[femto-network-config.sh](#femto-network-configsh)**     | Wi-Fi, Ethernet, and hostname management                          | Automates network setup for Wi-Fi and Ethernet.                           |
-| **[femto-watchclock-dog.sh](#femto-watchclock-dogsh)**              | Detects large time changes (≥1 week) and restarts meshtasticd     | Prevents time desynchronization issues in the mesh network.               |
+| **[femto-watchclock-dog.sh](#femto-watchclock-dogsh)**              | Detects large time changes (≥1 week) and restarts meshtasticd service     | Prevents [meshtasticd incommunicado bug](https://github.com/meshtastic/firmware/issues/5934).               |
 | **[femto-wifi-mesh-control.sh](#femto-wifi-mesh-controlsh)**        | Syncs Wi-Fi settings                                   |Keeps Wi-Fi settings synchronized between Linux and Meshtastic                                   | Prevents connectivity issues between Linux and Meshtastic|
 
 ### femto-boot-complete.sh
@@ -148,11 +148,6 @@ Software package manager GUI. Simplifies installing & updating software.
 ### femto-install-wizard.sh
 First-time setup wizard GUI. User-friendly UI for configuring Wi-Fi, hostname, and LoRa.
 
-### femto-watchclock-dog.sh
-Run by /etc/systemd/system/femto-watchclock-dog.service.
-
-Detects large time changes (≥1 week) and restarts meshtasticd.	Prevents time desynchronization issues in the mesh network.
-
 ### femto-network-config.sh
 Wi-Fi, Ethernet, and hostname management. Automates network setup for Wi-Fi and Ethernet.
 ```
@@ -173,6 +168,12 @@ Options are:
 
 To set Wi-Fi settings, use -r as last argument to trigger reset after wpa_supplicant.conf is modified.
 ```
+
+### femto-watchclock-dog.sh
+Run by /etc/systemd/system/femto-watchclock-dog.service.
+
+Detects large time changes (≥1 week) and restarts meshtasticd service. Prevents [meshtasticd incommunicado bug](https://github.com/meshtastic/firmware/issues/5934)
+
 ### femto-wifi-mesh-control.sh
 Run by \etc\systemd\system\femto-wifi-mesh-control.service.
 
