@@ -19,9 +19,9 @@ Each script is a tool or collection of tools used by various Foxbuntu features t
 | **[femto-utils.sh](#femto-utilssh)**              | System utilities                                                  | Provides logging, service management, and debugging tools.                |
 | **[femto-software.sh](#femto-softwaresh)**           | Software package manager GUI                                      | Simplifies installing & updating software.                       |
 | **[femto-install-wizard.sh](#femto-install-wizardsh)**     | First-time setup wizard GUI                                       | User-friendly UI for configuring Wi-Fi, hostname, and LoRa.               |
-| **[time_change.sh](#time_changesh)**              | Detects large time changes (≥1 week) and restarts meshtasticd     | Prevents time desynchronization issues in the mesh network.               |
 | **[femto-network-config.sh](#femto-network-configsh)**     | Wi-Fi, Ethernet, and hostname management                          | Automates network setup for Wi-Fi and Ethernet.                           |
-| **[wifi-mesh-control.sh](#wifi-mesh-controlsh)**        | Keeps Wi-Fi states synchronized                                   | Prevents connectivity issues between Linux and Meshtastic.                |
+| **[femto-watchclock-dog.sh](#femto-watchclock-dogsh)**              | Detects large time changes (≥1 week) and restarts meshtasticd     | Prevents time desynchronization issues in the mesh network.               |
+| **[femto-wifi-mesh-control.sh](#femto-wifi-mesh-controlsh)**        | Syncs Wi-Fi settings                                   |Keeps Wi-Fi settings synchronized between Linux and Meshtastic                                   | Prevents connectivity issues between Linux and Meshtastic|
 
 ### femto-boot-complete.sh
 Run by /etc/systemd/system/femto-boot-complete.service.
@@ -146,8 +146,8 @@ Software package manager GUI. Simplifies installing & updating software.
 ### femto-install-wizard.sh
 First-time setup wizard GUI. User-friendly UI for configuring Wi-Fi, hostname, and LoRa.
 
-### time_change.sh
-Run by /etc/systemd/system/time-monitor.service.
+### femto-watchclock-dog.sh
+Run by /etc/systemd/system/femto-watchclock-dog.service.
 
 Detects large time changes (≥1 week) and restarts meshtasticd.	Prevents time desynchronization issues in the mesh network.
 
@@ -172,6 +172,6 @@ Options are:
 To set Wi-Fi settings, use -r as last argument to trigger reset after wpa_supplicant.conf is modified.
 ```
 ### wifi-mesh-control.sh
-Run by \usr\lib\systemd\system\wifi-mesh-control.service.
+Run by \etc\systemd\system\femto-wifi-mesh-control.service.
 
-Synchronizes Wi-Fi settings. Keeps Wi-Fi states consistent between Linux and Meshtastic.
+Keeps Wi-Fi settings synchronized between Linux and Meshtastic. Prevents connectivity issues between Linux and Meshtastic
