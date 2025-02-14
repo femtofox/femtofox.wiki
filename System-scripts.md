@@ -17,7 +17,7 @@ Scripts are located in `/usr/local/bin`, while femto* services are located in `/
 | **[femto-kernel-modules.sh](#femto-kernel-modulessh)**     | Menu for managing kernel modules                                  | Allows easy customization without manually modifying system files.        |
 | **[femto-pinout.sh](#femto-pinoutsh)**             | Displays Femtofox hardware pinouts                                | Quick GPIO, UART, I2C, and LoRa pin reference.                            |
 | **[femto-license.sh](#femto-licensesh)**            | Displays Femtofox, Ubuntu, and Meshtastic licenses                | Ensures legal compliance for open-source and commercial projects.         |
-| **[femto-usb-config-tool.sh](#femto-usb-config-toolsh)**    | Reads USB config file (femtofox-config.txt) and applies settings  | Enables plug-and-play remote configuration via USB drive.                 |
+| **[femto-usb-config-tool.sh](#femto-usb-config-toolsh)**    | Reads USB config file (femtofox-config.txt) and applies settings  | Enables plug-and-play configuration via USB drive.                 |
 | **[femto-utils.sh](#femto-utilssh)**              | System utilities                                                  | Provides logging, service management, and debugging tools.                |
 | **[femto-software.sh](#femto-softwaresh)**           | Software package manager GUI                                      | Simplifies installing & updating software.                       |
 | **[femto-install-wizard.sh](#femto-install-wizardsh)**     | First-time setup wizard GUI                                       | User-friendly UI for configuring Wi-Fi, hostname, and LoRa.               |
