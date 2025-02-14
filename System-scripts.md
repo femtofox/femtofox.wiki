@@ -140,6 +140,7 @@ Options are:
 -E             Generate/overwrite SSH encryption keys
 -C "service"   Check if service is enabled, disabled, running
 -R "command"   Replace colors for dialog menus
+-v             Get Foxbuntu version
 ```
 
 ### femto-software.sh
