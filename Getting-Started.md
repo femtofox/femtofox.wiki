@@ -63,7 +63,9 @@ Foxbuntu is ready to operate almost from the first boot. The settings can be con
 
  2. SSH via wired Ethernet - connect a network cable either through the RJ45 port or by soldering directly to the Ethernet headers of the Luckfox (possible but not recommended) and connect it to your network. Identify the IP address via your DHCP server (e.g. your router) and connect using an SSH client of your choice.
 
- 3. SSH via Ethernet over USB - only the RTL8152 chipset has been tested, but most adapters should be supported.
+ 3. SSH via web browser - if the Femtofox is already on a network, either by wired Ethernet, or by wifi configured using the [[usb-config]] tool, then you can use a web browser to browse either to the Femtofox IP address , or to femto.local (where Femto is the hostname you have chosen for the node) on port 7681. The terminal utility will be available through the page at that address and port.
+
+ 4. SSH via Ethernet over USB - only the RTL8152 chipset has been tested, but most adapters should be supported.
 
 At first login, the default username and password is `femto`:`femto`. You are required to change the password on first login.
 
