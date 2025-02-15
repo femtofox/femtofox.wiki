@@ -40,7 +40,7 @@ To keep accurate time, it is strongly recommended that an RTC module be installe
 
 ## Operating System
 
- 1. Download the latest image of Foxbuntu from the [releases](https://github.com/femtofox/Femtofox/releases/) and extract from the 7z file with [7z program](https://www.7-zip.org/) or suitable alternative.
+ 1. Download the latest image of Foxbuntu from the [releases](https://github.com/femtofox/Femtofox/releases/) and extract from the zip file.
  2. Use an image flashing tool such as [Balena Etcher](https://www.balena.io/etcher) to flash the image to a suitable SD card (see [[supported hardware]]).
  Note: the image will not appear bootable to Etcher, but will be functional in use.
  3. Insert the SD card into the reader of the Femtofox.
