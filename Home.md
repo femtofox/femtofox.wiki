@@ -1,1 +1,13 @@
-Welcome to the femtofox wiki!
+Welcome to the Femtofox wiki!
+
+Use the sidebar to find what you're looking for, or choose from the list below:
+
+#### [[Getting started]] - Basic steps to get a Femtofox up and running.
+* [[USB Configuration Tool]] - The quickest and easiest way to configure a new node.
+* [[Femtofox Pinout]] - Find out where to place additional hardware.
+* [[Boot Codes]] - The LED is set up to give vital information during boot.
+* [[Building Foxbuntu (WSL)]] - The OS building script for Windows Subsystem for Linux (WSL)
+#### [[System Scripts]] - What all of the scripts do.
+#### [[Supported Hardware]] - SD cards, RTC modules, Wifi adaptors...
+#### [Community Hardware](https://github.com/femtofox/Femtofox_Community_Hardware) - Self-build hardware for Femtofox.
+
