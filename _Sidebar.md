@@ -1,5 +1,6 @@
 # [[Getting started]]
 * ## [[USB Configuration Tool]]
+* ## [Command Line Config Tool](https://github.com/femtofox/femtofox/wiki/Femto%E2%80%90config)
 * ## [[Femtofox Pinout]]
 * ## [[Boot Codes]]
 * ## [[Building Foxbuntu (WSL)]]
