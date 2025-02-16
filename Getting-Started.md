@@ -61,7 +61,7 @@ Foxbuntu is ready to operate almost from the first boot. The settings can be con
 
  2. SSH via wired Ethernet - connect a network cable either through the RJ45 port or by soldering directly to the Ethernet headers of the Luckfox (possible but not recommended) and connect it to your network. Identify the IP address via your DHCP server (e.g. your router) and connect using an SSH client of your choice.
 
- 3. SSH via web browser - if the Femtofox is already on a network, either by wired Ethernet, or by wifi configured using the [[usb-config]] tool, then you can use a web browser to browse either to the Femtofox IP address , or to femto.local (where Femto is the hostname you have chosen for the node) on port 7681. The terminal utility will be available through the page at that address and port.
+ 3. SSH via web browser - if the Femtofox is already on a network, either by wired Ethernet, or by wifi configured using the [usb-config](https://github.com/femtofox/femtofox/wiki/USB-Configuration-Tool) tool, then you can use a web browser to browse either to the Femtofox IP address , or to femto.local (where Femto is the hostname you have chosen for the node) on port 7681. The terminal utility will be available through the page at that address and port.
 
  4. SSH via Ethernet over USB - only the RTL8152 chipset has been tested, but most adapters should be supported.
 
@@ -75,9 +75,9 @@ After first login, run `sudo femto-config` or `sfc` from the command prompt to l
 </details>
 
 
-<B>   USB Config </B>
+<B>   USB configuration </B>
 
-See [[USB config tool]] for details on how to configure via a USB drive.
+See [[USB configuration tool]] for details on how to configure via a USB drive.
 
 
 ## Mesh Applications
