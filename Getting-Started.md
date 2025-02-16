@@ -26,8 +26,6 @@ The Femtofox Pro is available through the following licensed sellers:
  1. Open Source Country (USA)
  2. NomDeTom (UK)
  3. Noon (Central Korea)
- 4. TBC
- 5. TBC
 
 If you require a large quantity of Femtofox boards, please get in touch.
 </details>
@@ -57,7 +55,7 @@ Foxbuntu is ready to operate almost from the first boot. The settings can be con
 
 <details> <summary> Finding the correct com port </summary>
 
-* On Femtofox Pro, connect the *Power USB-C port* to your PC with a cable, and open a serial console application such as PuTTY for windows. Select your the Femtofox's COM port (find the correct COM port in Windows hitting <kbd>WIN</kbd>+<kbd>R</kbd> and entering `cmd /k wmic path Win32_SerialPort get DeviceID, Description && pause`. The port should be named "USB-SERIAL CH340".
+* On Femtofox Pro, connect the *Power USB-C port* to your PC with a cable, and open a serial console application such as PuTTY for windows or browser-based serial console [like this one in Chrome/Edge](https://googlechromelabs.github.io/serial-terminal/). Select your the Femtofox's COM port (find the correct COM port in Windows hitting <kbd>WIN</kbd>+<kbd>R</kbd> and entering `cmd /k wmic path Win32_SerialPort get DeviceID, Description && pause`. The port should be named "USB-SERIAL CH340".
 
 </details>
 
@@ -69,7 +67,7 @@ Foxbuntu is ready to operate almost from the first boot. The settings can be con
 
 At first login, the default username and password is `femto`:`femto`. You are required to change the password on first login.
 
-After first login, run `sudo femto-config` from the command prompt, and launch the setup wizard.
+After first login, run `sudo femto-config` or `sfc` from the command prompt to launch the setup wizard.
 
 [ 4. Web tool via Wifi AP mode - if a wifi adaptor is identified at first boot, and no configuration is provided for it, then the Femtofox will automatically generate a wifi hotspot to allow configuration. Connect to the wifi hotspot and access the web config tool using `192.168.4.1` in a browser.]: #
 [ 5. SSH via Wifi AP mode - ... ]: #
