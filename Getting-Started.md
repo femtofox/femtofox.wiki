@@ -81,7 +81,7 @@ See [[USB configuration tool]] for details on how to configure via a USB drive.
 
 
 ## Mesh Applications
-The Femtofox Configuration tool is a simple menu-based tool for configuring the various options available. If a specific setting is needed, you can consul [this tree-view of the menus](https://github.com/femtofox/femtofox/wiki/femto%E2%80%90config)
+The Femtofox Configuration tool is a simple menu-based tool for configuring the various options available. If a specific setting is needed, you can consult [this tree-view of the menus](https://github.com/femtofox/femtofox/wiki/femto%E2%80%90config)
 
 Femtofox is supplied with installers for many popular applications, such as:
 
