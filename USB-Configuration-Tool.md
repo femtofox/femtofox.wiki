@@ -30,12 +30,12 @@ wifi_ssid="Your SSID name"
 wifi_psk="wifipassword"
 wifi_country="US"
 timezone="America/New_York"
+meshtastic_cli="--set lora.modem_preset LONG_FAST"
 meshtastic_lora_radio="ebyte-e22-900m30s"
 meshtastic_url="https://meshtastic.org/e/#CgMSAQESCAgBOAFAA0gB"
 meshtastic_admin_key="T/b8EGvi/Nqi6GyGefJt/jOQr+5uWHHZuBavkNcUwWQ="
 meshtastic_legacy_admin="true"
 dont_run_if_log_exists="true"
-meshtastic_cli="--set lora.modem_preset LONG_FAST"
 ```
 
 Enter as many or as few settings as you like.
