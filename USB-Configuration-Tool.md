@@ -49,6 +49,8 @@ Use a timezone as it appears in [the tz database](https://en.wikipedia.org/wiki/
 
 #### Meshtastic
 
+Multiple `meshtastic_cli` lines can be added. This is important, as the Meshtastic CLI requires that different settings categories (such as `device` and `lora`) be handled in separate commands. See [Meshtastic CLI docs](https://meshtastic.org/docs/software/python/cli/) for more information.
+
  For `meshtastic_lora_radio`, choose your radio from the supported hardware list.
  Options are: 
  * `ebyte-e22-900m30s`
@@ -67,9 +69,6 @@ Use a timezone as it appears in [the tz database](https://en.wikipedia.org/wiki/
 
 > [!NOTE]
 > `dont_run_if_log_exists="true"` will prevent the USB configuration tool from working if there's a log present on the USB drive, indicating it has already been run. There is also an LED boot code for this, described in [Boot codes](./boot-codes.md).
-
-> [!NOTE]
-> Multiple `meshtastic_cli` lines can be added. This is important, as the Meshtastic CLI requires that different settings categories (such as `device` and `lora`) be handled in separate commands. See [Meshtastic CLI docs](https://meshtastic.org/docs/software/python/cli/) for more information.
 
 **To apply your configuration, reboot the Femtofox with the USB drive plugged in. No other USB drives can be plugged in at the same time.**
 A log (`femtofox-config.log`) is saved to `/home/femto` and the USB drive (except on NTFS, which is read only).
