@@ -9,6 +9,7 @@ Configurable settings are:
  - Timezone
  - Activity LED (blinky light - disable for minor power savings)
  - Meshtastic:
+     - CLI commands
      - LoRa radio model
 	 - Region, preset, channels via [URL](https://meshtastic.org/docs/software/python/cli/#--seturl-seturl)
 	 - Security: Add Admin Key(s)
@@ -34,6 +35,7 @@ meshtastic_url="https://meshtastic.org/e/#CgMSAQESCAgBOAFAA0gB"
 meshtastic_admin_key="T/b8EGvi/Nqi6GyGefJt/jOQr+5uWHHZuBavkNcUwWQ="
 meshtastic_legacy_admin="true"
 dont_run_if_log_exists="true"
+meshtastic_cli="--set lora.modem_preset LONG_FAST"
 ```
 
 Enter as many or as few settings as you like.
@@ -65,6 +67,9 @@ Use a timezone as it appears in [the tz database](https://en.wikipedia.org/wiki/
 
 > [!NOTE]
 > `dont_run_if_log_exists="true"` will prevent the USB configuration tool from working if there's a log present on the USB drive, indicating it has already been run. There is also an LED boot code for this, described in [Boot codes](./boot-codes.md).
+
+> [!NOTE]
+> Multiple `meshtastic_cli` lines can be added. This is important, as the Meshtastic CLI requires that different settings categories (such as `device` and `lora`) be handled in separate commands. See [Meshtastic CLI docs](https://meshtastic.org/docs/software/python/cli/) for more information.
 
 **To apply your configuration, reboot the Femtofox with the USB drive plugged in. No other USB drives can be plugged in at the same time.**
 A log (`femtofox-config.log`) is saved to `/home/femto` and the USB drive (except on NTFS, which is read only).
