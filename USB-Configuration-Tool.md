@@ -71,7 +71,7 @@ Multiple `meshtastic_cli` lines can be added. This is important, as the Meshtast
 #### Software to install
 Software package names are filenames (without `.sh` suffix) in `/usr/local/bin/packages`. Multiple packages can be installed by separating them with commas.
 > [!NOTE]
-> Some software (such as Samba) normally requires user interaction to complete. In this case, a message will display on serial console and in the USB config log warning that you will need to run the "initialization" option in the software menu for that package.
+> Some software (such as Samba) normally requires user interaction to complete. In this case, a message will display on serial console and in the USB config log warning that you will need to run the "initialization" option in the software menu for that package. Internet connectivity is required for software installation.
 
 Options for software to install include:
 * [Contact Client for Meshtastic](https://github.com/pdxlocations/contact/) (package name: `contact_client`)
