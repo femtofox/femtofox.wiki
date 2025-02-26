@@ -25,7 +25,6 @@ The Femtofox Pro is available for purchase, and has several added features:
 The Femtofox Pro is available through the following licensed sellers:
  1. Open Source Country (USA)
  2. NomDeTom (UK)
- 3. Noon (Central Korea)
 
 If you require a large quantity of Femtofox boards, please get in touch.
 </details>
@@ -42,6 +41,9 @@ To keep accurate time, it is strongly recommended that an RTC module be installe
  2. Use an image flashing tool such as [Balena Etcher](https://www.balena.io/etcher) to flash the image to a suitable SD card (see [[supported hardware]]).
  Note: the image will not appear bootable to Etcher, but will be functional in use.
  3. Insert the SD card into the reader of the Femtofox.
+
+> \[!NOTE\]
+> During first boot, a run-once script executes. While this script is running, the User LED will power on and off every half second. This can take up to about 7 minutes, after which Femtofox will reboot.
 
 ## Initial Configuration - Suggested Workflow
 Foxbuntu is ready to operate almost from the first boot. The settings can be configured using one of the following methods:
