@@ -24,7 +24,7 @@ The Femtofox Pro is available for purchase, and has several added features:
 
 The Femtofox Pro is available through the following licensed sellers:
  1. Open Source Country (USA)
- 2. NomDeTom (UK)
+ 2. [NomDeTom (UK)](https://nomdetom.etsy.com)
 
 If you require a large quantity of Femtofox boards, please get in touch.
 </details>
