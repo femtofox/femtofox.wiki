@@ -35,6 +35,7 @@ meshtastic_lora_radio="ebyte-e22-900m30s"
 meshtastic_url="https://meshtastic.org/e/#CgMSAQESCAgBOAFAA0gB"
 meshtastic_admin_key="T/b8EGvi/Nqi6GyGefJt/jOQr+5uWHHZuBavkNcUwWQ="
 meshtastic_legacy_admin="true"
+software_install="packageA,packageB"
 dont_run_if_log_exists="true"
 ```
 
@@ -66,6 +67,19 @@ Multiple `meshtastic_cli` lines can be added. This is important, as the Meshtast
  * `none` *(for simulated radio)*
 
  Clearing the `meshtastic_admin_key` list: The admin key list can contain up to three keys - *if more are added they will be ignored*. The USB configuration tool supports clearing the admin key list, after which you will need to re-add your admin key/s in a second operation. To clear the admin key list, enter `meshtastic_admin_key="clear"`.
+
+#### Software to install
+Software package names are filenames (without `.sh` suffix) in `/usr/local/bin/packages`. Multiple packages can be installed by separating them with commas.
+> [!NOTE]
+> Some software (such as Samba) normally requires user interaction to complete. In this case, a message will display on serial console and in the USB config log warning that you will need to run the "initialization" option in the software menu for that package.
+Options for software to install include:
+* [Contact Client for Meshtastic](https://github.com/pdxlocations/contact/) (package name: `contact_client`)
+* [Meshing Around BBS](https://github.com/SpudGunMan/meshing-around) (package name: `meshing_around`)
+* [Mosquitto MQTT Broker](https://mosquitto.org/) (package name: `mosquitto_mqtt_broker`)
+* [Mosquitto MQTT Client](https://mosquitto.org/) (package name: `mosquitto_mqtt_client`)
+* [The Comms Channel BBS (TC²-BBS)](https://github.com/TheCommsChannel/TC2-BBS-mesh) (package name: `tc2_bbs`)
+* [Samba file sharing server](https://www.samba.org/) - installed by default but disabled (package name: `samba`)
+* [ttyd Web Terminal](https://github.com/tsl0922/ttyd) - installed by default (package name: `ttyd`)
 
 > [!NOTE]
 > `dont_run_if_log_exists="true"` will prevent the USB configuration tool from working if there's a log present on the USB drive, indicating it has already been run. There is also an LED boot code for this, described in [Boot codes](./boot-codes.md).
