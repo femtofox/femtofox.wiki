@@ -11,3 +11,6 @@ When the Femtofox is finished booting, it will blink its User LED (see below) in
 | <p align="center">✅<br>**─&nbsp;&nbsp;&nbsp;─&nbsp;&nbsp;&nbsp;─&nbsp;&nbsp;&nbsp;─&nbsp;&nbsp;&nbsp;─**<br> 5 medium blinks, each lasting 0.5 seconds</center>| Boot complete. Appears on every successful boot and always appears last.| | 🎉 Hooray! |
 > \[!NOTE\]
 > Boot codes can appear in sequence - for example: one long (4 second) blink, followed by 5 medium (half second) blinks means the USB drive failed to mount, and that the boot sequence is complete.
+
+> \[!NOTE\]
+> During first boot, a run-once script executes. While this script is running, the User LED will power on and off every half second. This can take up to about 7 minutes, after which Femtofox will reboot.
