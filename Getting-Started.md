@@ -50,7 +50,7 @@ Foxbuntu is ready to operate almost from the first boot. The settings can be con
 
 <details>
 
-<summary> <B>  Command Line </B> </summary>
+<summary> <B>  Command Line (click here)</B> </summary>
  <br>
 
  1. Serial console - Connect a USB-C cable to the power/serial port (Femtofox Pro) or connect a serial-USB adaptor to TX/RX/Gnd of UART2 (Femtofox CE). Serial settings: 115200 baud, flow control off.
@@ -77,9 +77,7 @@ After first login, run `sudo femto-config` or `sfc` from the command prompt to l
 </details>
 
 
-<B>   USB configuration </B>
-
-See [[USB configuration tool]] for details on how to configure via a USB drive.
+<B>   USB configuration</B> - See [[USB configuration tool]] for details on how to configure via a USB drive.
 
 
 ## Mesh Applications
