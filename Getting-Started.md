@@ -12,7 +12,7 @@ To get started, you will need a Femtofox. You can either build or buy one.
 Directions for ordering PCBs and building a Femtofox can be found in the [Community Hardware repo](https://github.com/femtofox/Femtofox_Community_Hardware).
 
 <details>
-<summary> <B> 2. Buying a Femtofox </B> </summary>
+<summary> <B> 2. Buying a Femtofox (click here)</B> </summary>
 
 The Femtofox Pro is available for purchase, and has several added features:
 * Arrives fully assembled
@@ -55,7 +55,7 @@ Foxbuntu is ready to operate almost from the first boot. The settings can be con
 
  1. Serial console - Connect a USB-C cable to the power/serial port (Femtofox Pro) or connect a serial-USB adaptor to TX/RX/Gnd of UART2 (Femtofox CE). Serial settings: 115200 baud, flow control off.
 
-<details> <summary> Finding the correct COM port</summary>
+<details> <summary> Finding the correct COM port (click here)</summary>
 
 * On Femtofox Pro, connect the *Power USB-C port* to your PC with a cable, and open a serial console application such as PuTTY for windows or browser-based serial console [like this one in Chrome/Edge](https://googlechromelabs.github.io/serial-terminal/). Select your the Femtofox's COM port (find the correct COM port in Windows hitting <kbd>WIN</kbd>+<kbd>R</kbd> and entering `cmd /k wmic path Win32_SerialPort get DeviceID, Description && pause`. The port should be named "USB-SERIAL CH340". Serial settings: 115200 baud, flow control off.
 
