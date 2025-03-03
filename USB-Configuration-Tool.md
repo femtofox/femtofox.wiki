@@ -11,10 +11,11 @@ Configurable settings are:
  - Meshtastic:
      - CLI commands
      - LoRa radio model
-	 - Region, preset, channels via [URL](https://meshtastic.org/docs/software/python/cli/#--seturl-seturl)
-	 - Security: Add Admin Key(s)
-	 - Security: Clear Admin Key List
-	 - Security: [Legacy Admin Channel](https://meshtastic.org/docs/configuration/radio/security/#admin-channel-enabled) enable/disable
+     - Region, preset, channels via [URL](https://meshtastic.org/docs/software/python/cli/#--seturl-seturl)
+     - Security: Add Admin Key(s)
+     - Security: Clear Admin Key List
+     - Security: [Legacy Admin Channel](https://meshtastic.org/docs/configuration/radio/security/#admin-channel-enabled) enable/disable
+     - Enable/disable Meshtastic i2c support
 
 ## Instructions
 The USB drive must be formatted with a single FAT32, exFAT, NTFS (read only - log will not be saved to drive) or ext4 partition. Add a file named `femtofox-config.txt` and whichever settings you would like to change.
@@ -36,6 +37,7 @@ meshtastic_url="https://meshtastic.org/e/#CgMSAQESCAgBOAFAA0gB"
 meshtastic_admin_key="T/b8EGvi/Nqi6GyGefJt/jOQr+5uWHHZuBavkNcUwWQ="
 meshtastic_legacy_admin="true"
 software_install="packageA,packageB"
+meshtastic_i2c="disable"
 dont_run_if_log_exists="true"
 ```
 
@@ -66,7 +68,7 @@ Multiple `meshtastic_cli` lines can be added. This is important, as the Meshtast
  * `lr1121_tcxo` *(experimental, for Ebyte E80-900M2213S)*
  * `none` *(for simulated radio)*
 
- Clearing the `meshtastic_admin_key` list: The admin key list can contain up to three keys - *if more are added they will be ignored*. The USB configuration tool supports clearing the admin key list, after which you will need to re-add your admin key/s in a second operation. To clear the admin key list, enter `meshtastic_admin_key="clear"`.
+Clearing the `meshtastic_admin_key` list: The admin key list can contain up to three keys - *if more are added they will be ignored*. The USB configuration tool supports clearing the admin key list, after which you will need to re-add your admin key/s in a second operation. To clear the admin key list, enter `meshtastic_admin_key="clear"`.
 
 #### Software to install
 Software package names are filenames (without `.sh` suffix) in `/usr/local/bin/packages`. Multiple packages can be installed by separating them with commas.
