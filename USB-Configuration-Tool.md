@@ -25,7 +25,7 @@ The USB drive must be formatted with a single FAT32, exFAT, NTFS (read only - lo
 >
 > The USB configuration tool also blinks boot codes with the USER LED, which can help diagnose issues. Visit the [[Boot Codes]] page for more information.
 
-&emsp;&emsp;&emsp;&emsp;			**<a href download="https://raw.githubusercontent.com/femtofox/femtofox/refs/heads/main/assets/femtofox-config.txt">[Get an example USB configuration file here</a>](../../blob/main/assets/femtofox-config.txt)**
+&emsp;&emsp;&emsp;&emsp;			**[Get an example USB configuration file here](../../blob/main/assets/femtofox-config.txt)**
 ```
 wifi_ssid="Your SSID name"
 wifi_psk="wifipassword"
