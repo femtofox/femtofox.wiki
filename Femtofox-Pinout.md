@@ -11,8 +11,8 @@
 |7/49 |1C1    |CLK, IO       |        |16/54|1C6    |BUSY, IO      |
 |8/50 |1C2    |MOSI, IO      |        |15/59|1D3    |i2c SCL       |
 |9/51 |1C3    |MISO, IO      |        |14/58|1D2    |i2c SDA       |
-|10/52|1C4    |UART4-TX      |        |13/57|1D1    |UART3-RX, NRST|
-|11/53|1C5    |UART4-RX      |        |12/56|1D0    |UART3-TX, RXEN|
+|10/52|1C4    |UART4-RX      |        |13/57|1D1    |UART3-RX, NRST|
+|11/53|1C5    |UART4-TX      |        |12/56|1D0    |UART3-TX, RXEN|
 
 Pin ID explanation: **1C6** = GPIO bank **1**, group **C**, pin **6**.
 In Meshtasticd's config.yaml we use GPIO bank 1, and subtract 32 from the pin number.
