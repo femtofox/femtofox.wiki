@@ -4,6 +4,7 @@
 * ## [[Femtofox Pinout]]
 * ## [[Boot Codes]]
 * ## [[Building Foxbuntu (WSL)]]
+* ## [[Building Foxbuntu (Mac)]]
 # [[System Scripts]]
 # [[Supported Hardware]]
 # [Community Hardware](https://github.com/femtofox/Femtofox_Community_Hardware)
