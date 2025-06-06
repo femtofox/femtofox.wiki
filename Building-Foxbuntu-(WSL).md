@@ -14,6 +14,8 @@ This page provides a guide to build your own Foxbuntu image from scratch using t
 
 4) Run `wget https://raw.githubusercontent.com/femtofox/femtofox/refs/heads/main/environment-setup/foxbuntu-builder.sh -O foxbuntu-builder.sh`
 
+4a) Run `chmod +x foxbuntu-builder.sh` to enable execution
+
 5) Run `sudo ./foxbuntu-builder.sh`
 
 ![[images/foxbuntu_builder.webp]]
