@@ -5,6 +5,7 @@
 * ## [[Boot Codes]]
 * ## [[Building Foxbuntu (WSL)]]
 * ## [[Building Foxbuntu (Mac)]]
+* ## [[SSL Certs]]
 # [[System Scripts]]
 # [[Supported Hardware]]
 # [Community Hardware](https://github.com/femtofox/Femtofox_Community_Hardware)
