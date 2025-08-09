@@ -47,9 +47,9 @@ The following wifi chipsets/devices have their drivers included in the OS images
 |rtl8xxx other          |       |            |            |     |
 |                       |       |            |            |     |
 |**<u>Mediatek:**       |       |            |            |     |
-|mt7601u                |✔️     |✔️          |Idle: 0.739w|Tested:<br>[Genbasic RF 2A4M1](https://www.amazon.com/dp/B0BNFKJPXS): working|
+|mt7601u                |✔️     |✔️         |Idle: 0.739w|Tested:<br>[Genbasic RF 2A4M1](https://www.amazon.com/dp/B0BNFKJPXS): working|
 |mt76x0u                |       |            |            |     |
-|mt76x2u                |       |            |            |     |
+|mt76x2u                |❌     |❔         |            |Unreliable, see https://github.com/femtofox/femtofox/issues/420 for possible solution|
 |mt7663s                |       |            |            |     |
 |mt7663u                |       |            |            |     |
 |                       |       |            |            |     |
