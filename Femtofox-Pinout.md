@@ -58,5 +58,30 @@ PWR/DEBUG USB-C also carries serial with no adapter needed.
 KILL: add PWR switch or thermal cutoff/fuse & remove resistor.
 ```
 
+## Quick reference for hat pinout
+| Pin# | GPIO | Pin Name | Description |   |   | Pin# | GPIO | Pin Name | Description |
+|------|------|----------|-------------|---|---|------|------|----------|-------------|
+| 1    |      | 3.3V     |             |   |   | 2    |      | 5V       |             |
+| 3    | 2    | SDA      | (I2C)       |   |   | 4    |      | 5V       |             |
+| 5    | 3    | SCL      | (I2C)       |   |   | 6    |      | GND      |             |
+| 7    | 4    | Unused   |             |   |   | 8    | 14   | UART4 TX | (GPS)RX     |
+| 9    |      | GND      |             |   |   | 10   | 15   | UART4 RX | (GPS)TX     |
+| 11   | 17   | Unused   |             |   |   | 12   | 18   | NRST     | (LoRa)      |
+| 13   | 27   | Unused   |             |   |   | 14   |      | GND      |             |
+| 15   | 22   | Unused   |             |   |   | 16   | 23   | UART2TX  | Pro         |
+| 17   |      | 3.3V     |             |   |   | 18   | 24   | UART2RX  | Pro         |
+| 19   | 10   | MOSI     | (LoRa) SPI  |   |   | 20   |      | GND      |             |
+| 21   | 9    | MISO     | (LoRa) SPI  |   |   | 22   | 25   | Unused   |             |
+| 23   | 11   | CLK      | (LoRa) SPI  |   |   | 24   | 8    | Unused   |             |
+| 25   |      | GND      |             |   |   | 26   | 7    | Unused   |             |
+| 27   | 0    | Unused   |             |   |   | 28   | 1    | Unused   |             |
+| 29   | 5    | RXEN     |             |   |   | 30   |      | GND      |             |
+| 31   | 6    | Unused   |             |   |   | 32   | 12   |          |             |
+| 33   | 13   | Unused   |             |   |   | 34   |      | GND      |             |
+| 35   | 19   | Unused   |             |   |   | 36   | 16   | IRQ      | (LoRa)      |
+| 37   | 26   | Unused   |             |   |   | 38   | 20   | BUSY     | (LoRa)      |
+| 39   |      | GND      |             |   |   | 40   | 21   | CS       | (LoRa)      |
+
+## Other pinouts
 ![pinout](../blob/main/assets/images/luckfox_pinout.png?raw=true)
 ![pinout](../blob/main/assets/images/luckfox_pico_mini_original_wiring_diagram.jpg?raw=true)
